@@ -1,0 +1,23 @@
+[
+    {
+        "domain": "finance",
+        "intent": "security",
+        "entities": {
+            "item_to_block": "account"
+        },
+        "status": "COMPLETE",
+        "next_question": null,
+        "cleaned_up_sentence": "My account block, card joriwwwwwwwwwwwwwwwwwwwwwwwwwwwww",
+        "timestamp": "2026-03-24 21:38:37"
+    },
+    {
+        "domain": "unknown",
+        "intent": "general_inquiry",
+        "entities": {},
+        "status": "COMPLETE",
+        "next_question": null,
+        "truth_check_flags": [],
+        "cleaned_up_sentence": "Meera akkao un plough karu, kart chori.",
+        "timestamp": "2026-03-24 22:00:01"
+    }
+]
